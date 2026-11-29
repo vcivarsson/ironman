@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:52:47.987Z",
+  "updatedAt": "2026-11-29T13:57:00.856Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -12,14 +12,14 @@
       "km": 2470.4
     },
     "run": {
-      "count": 81,
-      "min": 3965,
-      "km": 680.6
+      "count": 82,
+      "min": 4692,
+      "km": 906.9
     },
     "other": {
-      "count": 61,
-      "min": 2980,
-      "km": 167.5
+      "count": 62,
+      "min": 3257,
+      "km": 184
     }
   },
   "byDate": {
@@ -2141,6 +2141,13 @@
     ],
     "2026-11-22": [
       {
+        "type": "run",
+        "label": "IRONMAN COZUMEL 140.6",
+        "durationMin": 727,
+        "distanceKm": 226.3,
+        "stravaId": 21158509014
+      },
+      {
         "type": "swim",
         "label": "Ironman Cozumel: Swim 🏊🏼‍♂️",
         "durationMin": 68,
@@ -2160,6 +2167,15 @@
         "durationMin": 277,
         "distanceKm": 42.2,
         "stravaId": 21090259840
+      }
+    ],
+    "2026-11-27": [
+      {
+        "type": "other",
+        "label": "Recovery",
+        "durationMin": 277,
+        "distanceKm": 16.5,
+        "stravaId": 21156052648
       }
     ]
   }
