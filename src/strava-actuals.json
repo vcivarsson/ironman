@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:26:38.946Z",
+  "updatedAt": "2026-12-03T04:34:51.437Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -17,9 +17,9 @@
       "km": 906.9
     },
     "other": {
-      "count": 62,
-      "min": 3257,
-      "km": 184
+      "count": 63,
+      "min": 3349,
+      "km": 191.4
     }
   },
   "byDate": {
@@ -2176,6 +2176,15 @@
         "durationMin": 277,
         "distanceKm": 16.5,
         "stravaId": 21156052648
+      }
+    ],
+    "2026-12-02": [
+      {
+        "type": "other",
+        "label": "Gick och köpte läsk",
+        "durationMin": 92,
+        "distanceKm": 7.4,
+        "stravaId": 21209199743
       }
     ]
   }
