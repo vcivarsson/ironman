@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:10:24.043Z",
+  "updatedAt": "2026-12-07T16:39:20.715Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -17,9 +17,9 @@
       "km": 906.9
     },
     "other": {
-      "count": 63,
-      "min": 3349,
-      "km": 191.4
+      "count": 65,
+      "min": 3463,
+      "km": 196.6
     }
   },
   "byDate": {
@@ -2185,6 +2185,22 @@
         "durationMin": 92,
         "distanceKm": 7.4,
         "stravaId": 21209199743
+      }
+    ],
+    "2026-12-06": [
+      {
+        "type": "other",
+        "label": "Morning Tennis",
+        "durationMin": 76,
+        "distanceKm": 3.8,
+        "stravaId": 21254138939
+      },
+      {
+        "type": "other",
+        "label": "Afternoon Tennis",
+        "durationMin": 38,
+        "distanceKm": 1.4,
+        "stravaId": 21255570119
       }
     ]
   }
