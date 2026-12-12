@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:41:56.701Z",
+  "updatedAt": "2026-12-12T20:24:04.703Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -17,9 +17,9 @@
       "km": 906.9
     },
     "other": {
-      "count": 66,
-      "min": 3512,
-      "km": 198.7
+      "count": 67,
+      "min": 3565,
+      "km": 203
     }
   },
   "byDate": {
@@ -2210,6 +2210,15 @@
         "durationMin": 49,
         "distanceKm": 2.1,
         "stravaId": 21292300403
+      }
+    ],
+    "2026-12-11": [
+      {
+        "type": "other",
+        "label": "Afternoon Hike",
+        "durationMin": 53,
+        "distanceKm": 4.3,
+        "stravaId": 21313951292
       }
     ]
   }
