@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:24:04.703Z",
+  "updatedAt": "2026-12-13T19:42:37.033Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -17,9 +17,9 @@
       "km": 906.9
     },
     "other": {
-      "count": 67,
-      "min": 3565,
-      "km": 203
+      "count": 68,
+      "min": 3615,
+      "km": 207.4
     }
   },
   "byDate": {
@@ -2219,6 +2219,15 @@
         "durationMin": 53,
         "distanceKm": 4.3,
         "stravaId": 21313951292
+      }
+    ],
+    "2026-12-12": [
+      {
+        "type": "other",
+        "label": "Lunch Hike",
+        "durationMin": 50,
+        "distanceKm": 4.4,
+        "stravaId": 21335260195
       }
     ]
   }
