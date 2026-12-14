@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:42:37.033Z",
+  "updatedAt": "2026-12-14T21:57:55.631Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -17,9 +17,9 @@
       "km": 906.9
     },
     "other": {
-      "count": 68,
-      "min": 3615,
-      "km": 207.4
+      "count": 70,
+      "min": 3664,
+      "km": 209.3
     }
   },
   "byDate": {
@@ -2228,6 +2228,22 @@
         "durationMin": 50,
         "distanceKm": 4.4,
         "stravaId": 21335260195
+      }
+    ],
+    "2026-12-13": [
+      {
+        "type": "other",
+        "label": "Spöade Carro som vanligt 🎾",
+        "durationMin": 39,
+        "distanceKm": 1.9,
+        "stravaId": 21336816588
+      },
+      {
+        "type": "other",
+        "label": "Cindy AMRAP",
+        "durationMin": 10,
+        "distanceKm": 0,
+        "stravaId": 21337035653
       }
     ]
   }
