@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:57:55.631Z",
+  "updatedAt": "2026-12-16T00:55:05.155Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -12,13 +12,13 @@
       "km": 2470.4
     },
     "run": {
-      "count": 82,
-      "min": 4692,
-      "km": 906.9
+      "count": 83,
+      "min": 4723,
+      "km": 911.9
     },
     "other": {
-      "count": 70,
-      "min": 3664,
+      "count": 71,
+      "min": 3715,
       "km": 209.3
     }
   },
@@ -2244,6 +2244,24 @@
         "durationMin": 10,
         "distanceKm": 0,
         "stravaId": 21337035653
+      }
+    ],
+    "2026-12-14": [
+      {
+        "type": "run",
+        "label": "Legs do not work",
+        "durationMin": 31,
+        "distanceKm": 5,
+        "stravaId": 21348758624
+      }
+    ],
+    "2026-12-15": [
+      {
+        "type": "other",
+        "label": "Afternoon Weight Training",
+        "durationMin": 51,
+        "distanceKm": 0,
+        "stravaId": 21360479076
       }
     ]
   }
