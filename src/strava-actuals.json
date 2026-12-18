@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:26:28.613Z",
+  "updatedAt": "2026-12-18T10:56:11.005Z",
   "ytd": {
     "swim": {
       "count": 43,
@@ -17,8 +17,8 @@
       "km": 911.9
     },
     "other": {
-      "count": 72,
-      "min": 3757,
+      "count": 73,
+      "min": 3808,
       "km": 209.3
     }
   },
@@ -2271,6 +2271,15 @@
         "durationMin": 42,
         "distanceKm": 0,
         "stravaId": 21371994080
+      }
+    ],
+    "2026-12-17": [
+      {
+        "type": "other",
+        "label": "Bara armar",
+        "durationMin": 51,
+        "distanceKm": 0,
+        "stravaId": 21382873649
       }
     ]
   }
