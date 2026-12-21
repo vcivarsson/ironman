@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-20T10:34:54.170Z",
+  "updatedAt": "2026-12-21T12:34:35.996Z",
   "ytd": {
     "swim": {
-      "count": 43,
-      "min": 1442,
-      "km": 71
+      "count": 44,
+      "min": 1479,
+      "km": 72.4
     },
     "bike": {
-      "count": 66,
-      "min": 5503,
-      "km": 2470.4
+      "count": 67,
+      "min": 5712,
+      "km": 2559.3
     },
     "run": {
-      "count": 83,
-      "min": 4723,
-      "km": 911.9
+      "count": 115,
+      "min": 7709,
+      "km": 1423.4
     },
     "other": {
-      "count": 73,
-      "min": 3808,
-      "km": 209.3
+      "count": 79,
+      "min": 3884,
+      "km": 210.1
     }
   },
   "byDate": {
@@ -82,6 +82,13 @@
         "durationMin": 22,
         "distanceKm": 1,
         "stravaId": 17232048632
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 30,
+        "distanceKm": 5,
+        "stravaId": 21416124898
       }
     ],
     "2026-01-31": [
@@ -103,6 +110,13 @@
       }
     ],
     "2026-02-02": [
+      {
+        "type": "run",
+        "label": "Morning Run",
+        "durationMin": 68,
+        "distanceKm": 12,
+        "stravaId": 21416124862
+      },
       {
         "type": "other",
         "label": "Afternoon Yoga",
@@ -163,6 +177,15 @@
         "stravaId": 17332143429
       }
     ],
+    "2026-02-09": [
+      {
+        "type": "run",
+        "label": "Morning Run",
+        "durationMin": 66,
+        "distanceKm": 11,
+        "stravaId": 21416124981
+      }
+    ],
     "2026-02-10": [
       {
         "type": "run",
@@ -207,6 +230,13 @@
       }
     ],
     "2026-02-21": [
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 33,
+        "distanceKm": 5.2,
+        "stravaId": 21416124942
+      },
       {
         "type": "other",
         "label": "Recovery / Hike",
@@ -258,6 +288,15 @@
         "stravaId": 17536666802
       }
     ],
+    "2026-02-27": [
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 47,
+        "distanceKm": 8.2,
+        "stravaId": 21416124911
+      }
+    ],
     "2026-02-28": [
       {
         "type": "bike",
@@ -303,6 +342,15 @@
         "stravaId": 17619874716
       }
     ],
+    "2026-03-06": [
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 48,
+        "distanceKm": 8.7,
+        "stravaId": 21416124944
+      }
+    ],
     "2026-03-07": [
       {
         "type": "run",
@@ -313,6 +361,13 @@
       }
     ],
     "2026-03-08": [
+      {
+        "type": "run",
+        "label": "Morning Run",
+        "durationMin": 24,
+        "distanceKm": 3.2,
+        "stravaId": 21416124894
+      },
       {
         "type": "bike",
         "label": "Tire change on PCH 👍",
@@ -360,6 +415,13 @@
         "durationMin": 14,
         "distanceKm": 0.7,
         "stravaId": 17702855599
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 40,
+        "distanceKm": 7,
+        "stravaId": 21416124920
       }
     ],
     "2026-03-15": [
@@ -369,6 +431,15 @@
         "durationMin": 62,
         "distanceKm": 8.9,
         "stravaId": 17736271435
+      }
+    ],
+    "2026-03-16": [
+      {
+        "type": "run",
+        "label": "Lunch Trail Run",
+        "durationMin": 62,
+        "distanceKm": 8.9,
+        "stravaId": 21416124978
       }
     ],
     "2026-03-17": [
@@ -389,6 +460,15 @@
         "stravaId": 17773797778
       }
     ],
+    "2026-03-19": [
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 38,
+        "distanceKm": 7,
+        "stravaId": 21416124913
+      }
+    ],
     "2026-03-21": [
       {
         "type": "run",
@@ -405,6 +485,13 @@
         "durationMin": 83,
         "distanceKm": 7.9,
         "stravaId": 17822639370
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 35,
+        "distanceKm": 5.1,
+        "stravaId": 21416124939
       }
     ],
     "2026-03-23": [
@@ -423,6 +510,15 @@
         "durationMin": 44,
         "distanceKm": 8.4,
         "stravaId": 17871588679
+      }
+    ],
+    "2026-03-27": [
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 44,
+        "distanceKm": 8.4,
+        "stravaId": 21416124909
       }
     ],
     "2026-03-28": [
@@ -444,6 +540,13 @@
       }
     ],
     "2026-03-30": [
+      {
+        "type": "run",
+        "label": "Lunch Run",
+        "durationMin": 90,
+        "distanceKm": 16,
+        "stravaId": 21416124953
+      },
       {
         "type": "swim",
         "label": "Ironman prep 🐠",
@@ -496,6 +599,13 @@
       }
     ],
     "2026-04-05": [
+      {
+        "type": "run",
+        "label": "Lunch Run",
+        "durationMin": 254,
+        "distanceKm": 40.6,
+        "stravaId": 21416038125
+      },
       {
         "type": "other",
         "label": "150 Lunges uphill. 150 Lunges downhill 👍",
@@ -606,6 +716,15 @@
         "stravaId": 18227145342
       }
     ],
+    "2026-04-23": [
+      {
+        "type": "run",
+        "label": "Morning Trail Run",
+        "durationMin": 50,
+        "distanceKm": 8,
+        "stravaId": 21416124946
+      }
+    ],
     "2026-04-25": [
       {
         "type": "other",
@@ -710,6 +829,13 @@
     ],
     "2026-05-11": [
       {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 71,
+        "distanceKm": 12,
+        "stravaId": 21416124878
+      },
+      {
         "type": "swim",
         "label": "Evening Swim",
         "durationMin": 29,
@@ -797,6 +923,13 @@
         "durationMin": 48,
         "distanceKm": 5.1,
         "stravaId": 18560919074
+      },
+      {
+        "type": "run",
+        "label": "Evening Run",
+        "durationMin": 198,
+        "distanceKm": 39,
+        "stravaId": 21416027494
       }
     ],
     "2026-05-19": [
@@ -936,6 +1069,13 @@
       }
     ],
     "2026-06-13": [
+      {
+        "type": "run",
+        "label": "Morning Run",
+        "durationMin": 129,
+        "distanceKm": 24,
+        "stravaId": 21416029934
+      },
       {
         "type": "bike",
         "label": "Morning Watt intervals",
@@ -1159,6 +1299,13 @@
         "durationMin": 93,
         "distanceKm": 41.2,
         "stravaId": 19374442614
+      },
+      {
+        "type": "run",
+        "label": "Lunch Run",
+        "durationMin": 82,
+        "distanceKm": 15,
+        "stravaId": 21416124923
       }
     ],
     "2026-07-20": [
@@ -1254,6 +1401,13 @@
     ],
     "2026-07-27": [
       {
+        "type": "run",
+        "label": "Lunch Run",
+        "durationMin": 129,
+        "distanceKm": 21,
+        "stravaId": 21416124968
+      },
+      {
         "type": "other",
         "label": "Building things 🪵",
         "durationMin": 133,
@@ -1294,6 +1448,13 @@
       }
     ],
     "2026-07-30": [
+      {
+        "type": "run",
+        "label": "Morning Run",
+        "durationMin": 203,
+        "distanceKm": 33.9,
+        "stravaId": 21416035058
+      },
       {
         "type": "bike",
         "label": "Speed ride ☀️",
@@ -1346,6 +1507,43 @@
         "durationMin": 121,
         "distanceKm": 21,
         "stravaId": 19583292580
+      }
+    ],
+    "2026-08-04": [
+      {
+        "type": "swim",
+        "label": "Morning Swim",
+        "durationMin": 37,
+        "distanceKm": 1.4,
+        "stravaId": 21416124970
+      },
+      {
+        "type": "other",
+        "label": "Morning Workout",
+        "durationMin": 1,
+        "distanceKm": 0,
+        "stravaId": 21416124963
+      },
+      {
+        "type": "bike",
+        "label": "Morning Ride",
+        "durationMin": 209,
+        "distanceKm": 88.9,
+        "stravaId": 21416124975
+      },
+      {
+        "type": "other",
+        "label": "Afternoon Workout",
+        "durationMin": 0,
+        "distanceKm": 0,
+        "stravaId": 21416124971
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 121,
+        "distanceKm": 21,
+        "stravaId": 21416124974
       }
     ],
     "2026-08-08": [
@@ -1428,6 +1626,13 @@
         "durationMin": 94,
         "distanceKm": 50.1,
         "stravaId": 19732199408
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 44,
+        "distanceKm": 7.6,
+        "stravaId": 21416124902
       }
     ],
     "2026-08-14": [
@@ -1496,6 +1701,13 @@
         "durationMin": 47,
         "distanceKm": 2.4,
         "stravaId": 19830507348
+      },
+      {
+        "type": "run",
+        "label": "Evening Run",
+        "durationMin": 226,
+        "distanceKm": 38.1,
+        "stravaId": 21416026018
       }
     ],
     "2026-08-21": [
@@ -1607,6 +1819,13 @@
         "durationMin": 31,
         "distanceKm": 3.3,
         "stravaId": 20026405991
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 45,
+        "distanceKm": 7.5,
+        "stravaId": 21416124905
       }
     ],
     "2026-09-04": [
@@ -1625,6 +1844,15 @@
         "durationMin": 39,
         "distanceKm": 7.3,
         "stravaId": 20054371710
+      }
+    ],
+    "2026-09-06": [
+      {
+        "type": "run",
+        "label": "Evening Run",
+        "durationMin": 39,
+        "distanceKm": 7.3,
+        "stravaId": 21416124870
       }
     ],
     "2026-09-07": [
@@ -1829,6 +2057,13 @@
         "stravaId": 20418367999
       },
       {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 146,
+        "distanceKm": 29,
+        "stravaId": 21416024050
+      },
+      {
         "type": "bike",
         "label": "Evening Ride",
         "durationMin": 27,
@@ -1853,6 +2088,13 @@
       }
     ],
     "2026-10-04": [
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 114,
+        "distanceKm": 20,
+        "stravaId": 21416124925
+      },
       {
         "type": "other",
         "label": "Outdoor leg stability and shoulder strength",
@@ -1925,6 +2167,13 @@
         "durationMin": 66,
         "distanceKm": 12,
         "stravaId": 20554311601
+      },
+      {
+        "type": "run",
+        "label": "Evening Run",
+        "durationMin": 248,
+        "distanceKm": 37.7,
+        "stravaId": 21416032620
       }
     ],
     "2026-10-15": [
@@ -1950,6 +2199,13 @@
         "durationMin": 66,
         "distanceKm": 4.5,
         "stravaId": 20612871392
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 36,
+        "distanceKm": 5.1,
+        "stravaId": 21416124866
       }
     ],
     "2026-10-17": [
@@ -2004,6 +2260,13 @@
         "durationMin": 161,
         "distanceKm": 80,
         "stravaId": 20717020221
+      },
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 77,
+        "distanceKm": 14,
+        "stravaId": 21416124955
       }
     ],
     "2026-10-25": [
@@ -2103,6 +2366,15 @@
         "stravaId": 20913293354
       }
     ],
+    "2026-11-09": [
+      {
+        "type": "run",
+        "label": "Morning Run",
+        "durationMin": 149,
+        "distanceKm": 25,
+        "stravaId": 21416124969
+      }
+    ],
     "2026-11-14": [
       {
         "type": "other",
@@ -2155,11 +2427,25 @@
         "stravaId": 21090259719
       },
       {
+        "type": "other",
+        "label": "Morning Workout",
+        "durationMin": 6,
+        "distanceKm": 0.7,
+        "stravaId": 21416095976
+      },
+      {
         "type": "bike",
         "label": "Ironman Cozumel: Bike 🚴",
         "durationMin": 363,
         "distanceKm": 180.3,
         "stravaId": 21090259756
+      },
+      {
+        "type": "other",
+        "label": "Afternoon Workout",
+        "durationMin": 1,
+        "distanceKm": 0.1,
+        "stravaId": 21416096594
       },
       {
         "type": "run",
@@ -2280,6 +2566,22 @@
         "durationMin": 51,
         "distanceKm": 0,
         "stravaId": 21382873649
+      }
+    ],
+    "2026-12-20": [
+      {
+        "type": "other",
+        "label": "Air Runner sprints 10 x 30:30",
+        "durationMin": 21,
+        "distanceKm": 0,
+        "stravaId": 21414419897
+      },
+      {
+        "type": "other",
+        "label": "Leg battle 🌋",
+        "durationMin": 47,
+        "distanceKm": 0,
+        "stravaId": 21414419904
       }
     ]
   }
