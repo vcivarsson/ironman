@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:24:12.915Z",
+  "updatedAt": "2026-12-23T11:59:02.977Z",
   "ytd": {
     "swim": {
       "count": 44,
@@ -17,8 +17,8 @@
       "km": 1423.4
     },
     "other": {
-      "count": 80,
-      "min": 3938,
+      "count": 81,
+      "min": 3976,
       "km": 210.1
     }
   },
@@ -2591,6 +2591,15 @@
         "durationMin": 54,
         "distanceKm": 0,
         "stravaId": 21426157515
+      }
+    ],
+    "2026-12-22": [
+      {
+        "type": "other",
+        "label": "300 reps legs for fun",
+        "durationMin": 38,
+        "distanceKm": 0,
+        "stravaId": 21438005910
       }
     ]
   }
