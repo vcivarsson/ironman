@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:06:45.912Z",
+  "updatedAt": "2026-12-25T11:55:52.655Z",
   "ytd": {
     "swim": {
       "count": 44,
@@ -17,8 +17,8 @@
       "km": 1423.4
     },
     "other": {
-      "count": 81,
-      "min": 3976,
+      "count": 82,
+      "min": 4028,
       "km": 210.1
     }
   },
@@ -2600,6 +2600,15 @@
         "durationMin": 38,
         "distanceKm": 0,
         "stravaId": 21438005910
+      }
+    ],
+    "2026-12-24": [
+      {
+        "type": "other",
+        "label": "Xmas gym 🎄",
+        "durationMin": 52,
+        "distanceKm": 0,
+        "stravaId": 21457640073
       }
     ]
   }
