@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:55:52.655Z",
+  "updatedAt": "2026-12-26T11:26:03.630Z",
   "ytd": {
     "swim": {
       "count": 44,
@@ -17,9 +17,9 @@
       "km": 1423.4
     },
     "other": {
-      "count": 82,
-      "min": 4028,
-      "km": 210.1
+      "count": 83,
+      "min": 4144,
+      "km": 219
     }
   },
   "byDate": {
@@ -2609,6 +2609,15 @@
         "durationMin": 52,
         "distanceKm": 0,
         "stravaId": 21457640073
+      }
+    ],
+    "2026-12-25": [
+      {
+        "type": "other",
+        "label": "Morning Hike",
+        "durationMin": 116,
+        "distanceKm": 8.9,
+        "stravaId": 21466595899
       }
     ]
   }
