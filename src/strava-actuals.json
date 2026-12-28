@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:35:34.277Z",
+  "updatedAt": "2026-12-28T13:54:38.217Z",
   "ytd": {
     "swim": {
       "count": 44,
@@ -12,9 +12,9 @@
       "km": 2559.3
     },
     "run": {
-      "count": 115,
-      "min": 7709,
-      "km": 1423.4
+      "count": 116,
+      "min": 7754,
+      "km": 1430.5
     },
     "other": {
       "count": 83,
@@ -2618,6 +2618,15 @@
         "durationMin": 116,
         "distanceKm": 8.9,
         "stravaId": 21466595899
+      }
+    ],
+    "2026-12-27": [
+      {
+        "type": "run",
+        "label": "Afternoon Run",
+        "durationMin": 45,
+        "distanceKm": 7.1,
+        "stravaId": 21491476802
       }
     ]
   }
