@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:54:38.217Z",
+  "updatedAt": "2026-12-29T13:17:53.089Z",
   "ytd": {
     "swim": {
       "count": 44,
@@ -17,8 +17,8 @@
       "km": 1430.5
     },
     "other": {
-      "count": 83,
-      "min": 4144,
+      "count": 84,
+      "min": 4205,
       "km": 219
     }
   },
@@ -2627,6 +2627,15 @@
         "durationMin": 45,
         "distanceKm": 7.1,
         "stravaId": 21491476802
+      }
+    ],
+    "2026-12-28": [
+      {
+        "type": "other",
+        "label": "Back workout 🥦",
+        "durationMin": 61,
+        "distanceKm": 0,
+        "stravaId": 21502114584
       }
     ]
   }
