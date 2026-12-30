@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:17:53.089Z",
+  "updatedAt": "2026-12-30T12:32:44.074Z",
   "ytd": {
     "swim": {
       "count": 44,
@@ -17,8 +17,8 @@
       "km": 1430.5
     },
     "other": {
-      "count": 84,
-      "min": 4205,
+      "count": 85,
+      "min": 4240,
       "km": 219
     }
   },
@@ -2636,6 +2636,15 @@
         "durationMin": 61,
         "distanceKm": 0,
         "stravaId": 21502114584
+      }
+    ],
+    "2026-12-29": [
+      {
+        "type": "other",
+        "label": "🏋🏼‍♂️🏋🏼‍♂️🏋🏼‍♂️",
+        "durationMin": 35,
+        "distanceKm": 0,
+        "stravaId": 21516568230
       }
     ]
   }
